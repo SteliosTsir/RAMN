@@ -924,10 +924,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "U?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "U12")
 					(unit 1)
@@ -1020,10 +1016,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "C?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "C41")
 					(unit 1)
@@ -1116,10 +1108,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "C?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "C42")
 					(unit 1)
@@ -1208,10 +1196,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "#PWR?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "#PWR079")
 					(unit 1)
@@ -1300,10 +1284,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "#PWR?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "#PWR080")
 					(unit 1)
@@ -1392,10 +1372,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "#PWR?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "#PWR078")
 					(unit 1)
@@ -1486,10 +1462,6 @@
 		)
 		(instances
 			(project "ramn"
-				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
-					(reference "D?")
-					(unit 1)
-				)
 				(path "/98e76b9a-f00a-4d4c-afc6-3dcf96a03706/00000000-0000-0000-0000-00005d7dea89/00000000-0000-0000-0000-00005d7f286f"
 					(reference "D4")
 					(unit 1)

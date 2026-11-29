@@ -35,3 +35,4 @@ scripts/build/build_workspace/
 workspace/
 __pycache__/
 *.so
+hardware/V1_revB/**/*.bak
