@@ -70,7 +70,116 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|121002369|96018990|00000000-0000-0000-0000-00005def19c1|00000000-0000-0000-0000-00005fc35313",
+          "Original Toyota placement"
+        ],
+        [
+          "courtyards_overlap|45946105|44280957|00000000-0000-0000-0000-00005fc0d178|00000000-0000-0000-0000-00005fc3e1c1",
+          "Original Toyota placement"
+        ],
+        [
+          "courtyards_overlap|47377357|94323434|00000000-0000-0000-0000-00005de83d6a|00000000-0000-0000-0000-00005fc3530b",
+          "Original Toyota placement"
+        ],
+        [
+          "hole_clearance|122555000|93345000|5f959ba8-b533-4311-aff7-dc4c87d1bc48|4d17d7a2-9d83-40c5-b40e-3b582b2c87cf",
+          "Original Toyota placement"
+        ],
+        [
+          "hole_clearance|44450000|46990000|6ca26f70-b93f-48cd-853a-94de59359ca9|f65ec506-6baa-4e0e-8fde-ea70bc2ae086",
+          "Original Toyota placement"
+        ],
+        [
+          "hole_clearance|44450000|93345000|eafeef0b-d9f3-42f5-855b-ff482954c30a|95ee2e24-f715-4440-bf40-64576382bf7b",
+          "Original Toyota placement"
+        ],
+        [
+          "silk_overlap|114935000|91888000|13dbe4ee-2cbf-4cc2-8155-b6fca32e320c|72009777-cee8-48ab-9896-19f1cd9a74fd",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|45085000|86741000|48e3e184-ddbc-4b69-9424-8fca6b164186|83498674-5d30-47b1-8bbc-5275f63a339f",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|47275000|57531000|0dd7efbe-b5f0-495c-b480-5156a1d7a347|850a32b5-e407-4002-9565-99b75e7220df",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|49530000|91888000|2cde5cb3-29fa-48bb-9d4c-1bd3fcb9bcdc|90efb6d8-b595-499c-9432-3aa723d5fb22",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|81975000|43247000|810d6224-c317-4f32-9e8f-75364211cec3|895e4836-9f0f-4ca8-a0b5-3af9eafab4f8",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|81975000|43247000|810d6224-c317-4f32-9e8f-75364211cec3|f67a2d02-8527-4fca-9c5e-bb3ac1fb5e1b",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|81975000|97028000|31d7932e-0804-4e12-ae3c-18977ee74463|d9436ad7-c565-461d-ae76-8190306c8fe5",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|81975000|97088000|6819e312-f83d-41a5-85c4-a7c64d114a6f|d9436ad7-c565-461d-ae76-8190306c8fe5",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|82296000|67564000|c662ad3b-e696-4b0f-83a3-2f758067df35|c851534a-c46c-4d09-9c7f-9809c5485e71",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|84963000|97028000|b4e47a44-9b9d-405d-911c-8786e4ea893d|cce2aee4-d26f-4d16-8bf0-cdc6b60b27a7",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|85030000|43247000|66962025-f5d3-46b9-b161-4960226ccd52|810d6224-c317-4f32-9e8f-75364211cec3",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|85030000|43247000|810d6224-c317-4f32-9e8f-75364211cec3|fa64b843-cff3-4463-ba69-83478891a94c",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|85030000|97088000|6f4461c4-b3dd-4e76-9705-75eccfe964bc|b4e47a44-9b9d-405d-911c-8786e4ea893d",
+          "Original Toyota Design"
+        ],
+        [
+          "silk_overlap|95504000|67564000|79f49eb0-4f58-4fb8-91a2-d47e66098437|a1f56941-62a0-422b-99e1-e80a893d8c5a",
+          "Original Toyota Design"
+        ],
+        [
+          "starved_thermal|100330000|54457500|00000000-0000-0000-0000-000060b84337|9cd5cde7-248f-4bb1-aa19-0c5fcbc7c617|F.Cu",
+          "Original Toyota layout"
+        ],
+        [
+          "starved_thermal|109194500|53086000|00000000-0000-0000-0000-000060b84337|e3d7eb67-8b25-4a7e-8182-e49664adc831|F.Cu",
+          "Original Toyota layout"
+        ],
+        [
+          "starved_thermal|58801000|66486000|00000000-0000-0000-0000-000060b84337|001016fa-bf5c-41a1-84ea-00b6ed061588|F.Cu",
+          "Original Toyota layout"
+        ],
+        [
+          "starved_thermal|78105000|77622500|00000000-0000-0000-0000-000060b84337|9d4c621b-f978-4689-bdf2-fe98371391ba|F.Cu",
+          "Original Toyota layout"
+        ],
+        [
+          "starved_thermal|81675000|81535000|00000000-0000-0000-0000-000060b84337|0c934c36-7ff0-4720-b06a-a8b5d90a59ae|F.Cu",
+          "Original Toyota layout"
+        ],
+        [
+          "starved_thermal|88265000|51282500|00000000-0000-0000-0000-000060b84337|b89b9485-63f8-4862-9a29-c23b24735e47|F.Cu",
+          "Original Toyota layout"
+        ],
+        [
+          "starved_thermal|97155000|64287500|00000000-0000-0000-0000-000060b84337|aaf2c20d-2df1-44b5-85ac-ce24efe91f37|F.Cu",
+          "Original Toyota layout"
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -103,7 +212,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
