@@ -1,6 +1,12 @@
 docs/_build
 docs/_static
 docs/_templates
+hardware/V1_revB/**/*.kicad_prl
+hardware/V1_revB/**/fp-info-cache
+hardware/V1_revB/**/*-backups/
+hardware/V1_revB/**/.history/
+hardware/V1_revB/**/*.lck
+hardware/V1_revB/**/_autosave-*
 hardware/V1revC_kiCAD7/0_ramn/~ramn.kicad_pcb.lck
 hardware/V1revC_kiCAD7/0_ramn/~ramn.kicad_sch.lck
 firmware/RAMNV1/Debug

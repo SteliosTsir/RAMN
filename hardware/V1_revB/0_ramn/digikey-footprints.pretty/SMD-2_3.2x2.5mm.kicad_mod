@@ -1,0 +1,197 @@
+(footprint "SMD-2_3.2x2.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "http://www.ndk.com/images/products/catalog/c_NX3225GD-STD-CRA-3_e.pdf")
+	(property "Reference" "Y4"
+		(at -0.889 -2.413 90)
+		(layer "F.SilkS")
+		(uuid "7892559e-25dd-4fbd-8301-6c695dee68e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NX3225GD-8MHZ-STD-CRA-3"
+		(at 0 2.67 0)
+		(layer "F.Fab")
+		(uuid "ad562d8b-58cc-49c7-8d59-28c34a8b7612")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "067df19d-2394-4efe-89fb-58f7ec68111e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87932cc4-79de-47f1-8eb7-86ab904fae23")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.5 1.5)
+		(end 0 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "244c971f-22d4-446f-ac61-733b221a25bb")
+	)
+	(fp_line
+		(start 0 -1.5)
+		(end -0.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fe7240f-ffae-4961-a637-146f379a5ba3")
+	)
+	(fp_line
+		(start 0 -1.5)
+		(end 0.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4540f9cc-9d0a-4f45-a4b1-061114dcf723")
+	)
+	(fp_line
+		(start 0 1.5)
+		(end 0.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "230c8f17-988a-40ef-9612-c5572129d8de")
+	)
+	(fp_line
+		(start -1.95 -1.6)
+		(end -1.95 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "651f7670-ca84-40c2-9216-7ed41af18026")
+	)
+	(fp_line
+		(start 1.95 -1.6)
+		(end -1.95 -1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "950011bf-9fed-4e99-9c93-9af3dbe0930f")
+	)
+	(fp_line
+		(start 1.95 -1.6)
+		(end 1.95 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "671468e3-86f4-44da-a010-abfa41ca0215")
+	)
+	(fp_line
+		(start 1.95 1.6)
+		(end -1.95 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6267b7ea-016d-4f1d-aca5-f47fb5e9b3ad")
+	)
+	(fp_line
+		(start -1.6 -1.35)
+		(end -1.6 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e58960e6-3753-4ef5-a6ce-ce1b984a4503")
+	)
+	(fp_line
+		(start -1.6 -1.35)
+		(end 1.6 -1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4bde773f-329f-42ed-b78c-4e4d65627d6f")
+	)
+	(fp_line
+		(start -1.6 1.35)
+		(end 1.6 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9ad64377-7022-4425-b460-01000d484415")
+	)
+	(fp_line
+		(start 1.6 -1.35)
+		(end 1.6 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "247cd2b2-de34-49ac-9c7c-0afeff7347cc")
+	)
+	(pad "1" smd rect
+		(at -0.95 0)
+		(size 1.5 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1c3f8e03-00a2-48cb-9810-5c58e23c4032")
+	)
+	(pad "2" smd rect
+		(at 0.95 0)
+		(size 1.5 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c4ade2d9-679a-4100-8233-ad7fe781d99d")
+	)
+	(embedded_fonts no)
+	(model "${KISYS3DMOD}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

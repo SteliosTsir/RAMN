@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "new_ramn") (type "KiCad") (uri "${KIPRJMOD}/new_ramn.kicad_sym") (options "") (descr "RAMN project symbols"))
+)
