@@ -1,5 +1,5 @@
 Drill report for ramn.kicad_pcb
-Created on 2026-12-01T03:38:31
+Created on 2026-12-01T14:20:44
 
 Copper Layer Stackup:
     =============================================================
@@ -10,13 +10,13 @@ Copper Layer Stackup:
 Drill file 'ramn-PTH-drl.gbr' contains
     plated through holes:
     =============================================================
-    T1  0.400mm  0.0157"  (194 holes))
+    T1  0.400mm  0.0157"  (193 holes))
     T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
     T3  1.000mm  0.0394"  (104 holes))
     T4  1.200mm  0.0472"  (6 holes))
     T5  1.500mm  0.0591"  (10 holes))
 
-    Total plated holes count 318
+    Total plated holes count 317
 
 
 Drill file 'ramn-NPTH-drl.gbr' contains
