@@ -1,0 +1,47 @@
+** Drc report for ramn.kicad_pcb **
+** Created on 2026-12-01T02:59:08 **
+** Report includes: Errors, Warnings **
+
+** Found 6 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(46.6800 mm, 56.3000 mm): Pad A1 [GND] of J1 on F.Cu
+    @(45.6050 mm, 56.6100 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(46.6800 mm, 62.7000 mm): Pad B1 [GND] of J1 on F.Cu
+    @(45.6050 mm, 62.3900 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(46.6800 mm, 62.7000 mm): Pad A12 [GND] of J1 on F.Cu
+    @(45.6050 mm, 62.3900 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(46.6800 mm, 56.3000 mm): Pad B12 [GND] of J1 on F.Cu
+    @(45.6050 mm, 56.6100 mm): NPTH pad of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(35.5600 mm, 38.1000 mm): Zone [GND] on F.Cu, priority 0
+    @(46.6800 mm, 56.3000 mm): Pad B12 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(35.5600 mm, 38.1000 mm): Zone [GND] on F.Cu, priority 0
+    @(46.6800 mm, 56.3000 mm): Pad A1 [GND] of J1 on F.Cu
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.1050 mm, 63.8200 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+    @(42.5000 mm, 63.2450 mm): Track [Net-(J1-SHIELD)] on F.Cu, length 8.0650 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+    - Footprint doesn't match copy in library
+
+** End of Report **

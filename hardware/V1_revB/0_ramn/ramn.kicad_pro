@@ -96,15 +96,27 @@
           "Original Toyota placement"
         ],
         [
+          "hole_clearance|46255000|56450000|6ebe97c3-8bbf-431c-b18c-21f24cae4fdc|8e2bfaa3-f9a5-4b2b-bafc-d3f56614a283",
+          ""
+        ],
+        [
+          "hole_clearance|46255000|56450000|99bb64fd-c799-4254-af16-2b39ec46b53b|8e2bfaa3-f9a5-4b2b-bafc-d3f56614a283",
+          ""
+        ],
+        [
+          "hole_clearance|46255000|62550000|99a86332-a346-4e64-8cf3-8648e1bf5ef9|80b05c2f-5bb5-4447-ac52-990f790c615f",
+          ""
+        ],
+        [
+          "hole_clearance|46255000|62550000|d3fd0bc0-46d4-49d6-855d-12793b6b8c16|80b05c2f-5bb5-4447-ac52-990f790c615f",
+          ""
+        ],
+        [
           "silk_overlap|114935000|91888000|13dbe4ee-2cbf-4cc2-8155-b6fca32e320c|72009777-cee8-48ab-9896-19f1cd9a74fd",
           "Original Toyota Design"
         ],
         [
           "silk_overlap|45085000|86741000|48e3e184-ddbc-4b69-9424-8fca6b164186|83498674-5d30-47b1-8bbc-5275f63a339f",
-          "Original Toyota Design"
-        ],
-        [
-          "silk_overlap|47275000|57531000|0dd7efbe-b5f0-495c-b480-5156a1d7a347|850a32b5-e407-4002-9565-99b75e7220df",
           "Original Toyota Design"
         ],
         [
@@ -178,6 +190,10 @@
         [
           "starved_thermal|97155000|64287500|00000000-0000-0000-0000-000060b84337|aaf2c20d-2df1-44b5-85ac-ce24efe91f37|F.Cu",
           "Original Toyota layout"
+        ],
+        [
+          "unconnected_items|46105000|63820000|F.Cu|4|5d9da801-19c9-4a5c-bac7-473f7c2c506a|6e52623d-0a8f-49f1-a173-cda1298c7878",
+          ""
         ]
       ],
       "meta": {
