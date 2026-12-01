@@ -1563,7 +1563,7 @@
         "uuid": "98e76b9a-f00a-4d4c-afc6-3dcf96a03706"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG4,#PWR82,J1,J7,R18-19",
     "variants": []
   },
   "sheets": [
