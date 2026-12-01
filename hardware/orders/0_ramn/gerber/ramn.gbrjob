@@ -34,52 +34,52 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "ramn-F_Cu.gtl",
+      "Path": "ramn.gtl",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-B_Cu.gbl",
+      "Path": "ramn.gbl",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-F_Paste.gtp",
+      "Path": "ramn.gtp",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-B_Paste.gbp",
+      "Path": "ramn.gbp",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-F_Silkscreen.gto",
+      "Path": "ramn.gto",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-B_Silkscreen.gbo",
+      "Path": "ramn.gbo",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-F_Mask.gts",
+      "Path": "ramn.gts",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "ramn-B_Mask.gbs",
+      "Path": "ramn.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "ramn-User_Comments.gbr",
+      "Path": "ramn.gbr",
       "FileFunction": "Other,User",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "ramn-Edge_Cuts.gm1",
+      "Path": "ramn.gm1",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

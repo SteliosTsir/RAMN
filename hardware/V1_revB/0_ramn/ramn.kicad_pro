@@ -1435,7 +1435,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../orders/0_ramn/gerber/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
